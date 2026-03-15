@@ -161,7 +161,7 @@ export default function HeroSection() {
 
           <p className="hero__sub">
             Bringing your ideas to life with clean, efficient, and scalable code
-            — from pixel-perfect UIs to robust full-stack systems.
+            from pixel-perfect UIs to robust full-stack systems.
           </p>
 
           <div className="hero__stats">
